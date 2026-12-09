@@ -1,9 +1,9 @@
 {
   "meta": {
-    "last_update": "2026-12-08 19:38",
+    "last_update": "2026-12-09 22:35",
     "start_date": "2026-06-12",
     "initial_capital": 10000,
-    "current_capital": -1613246.0,
+    "current_capital": -1826831.0,
     "total_capital": 10900000,
     "cash": 204.0,
     "total_market_value": 10038495.0,
@@ -380,8 +380,8 @@
       "buy_date": "2026-07-10",
       "strategy": "manual",
       "shares": 4271700,
-      "current_price": 1.97,
-      "pct": -16.17,
+      "current_price": 1.92,
+      "pct": -18.3,
       "market_value": 10038495.0,
       "profit": 0,
       "stop_loss": 2.28,
@@ -1223,6 +1223,10 @@
     {
       "date": "2026-12-08",
       "equity": -161.3246
+    },
+    {
+      "date": "2026-12-09",
+      "equity": -182.6831
     }
   ],
   "monthly": [
